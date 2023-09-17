@@ -24,5 +24,5 @@ Para MacOs
   `},`
   `{ `
     `"key": "ctrl+shift+n",`
-    `"command": "explorer.newFolder"```
+    `"command": "explorer.newFolder"`
   `}`
